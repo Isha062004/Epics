@@ -1,0 +1,28 @@
+{
+  "name": "auth-app",
+  "version": "1.0.0",
+  "description": "Full-stack authentication app with React, Node.js, and MongoDB",
+  "private": true,
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "start": "echo 'Please run server and client separately' && echo 'Terminal 1: cd server && npm start' && echo 'Terminal 2: cd client && npm start'",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "dev-server": "cd server && npm run dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/auth-app.git"
+  },
+  "keywords": [
+    "authentication",
+    "react",
+    "nodejs",
+    "mongodb",
+    "express",
+    "login",
+    "signup"
+  ],
+  "author": "",
+  "license": "ISC"
+}
