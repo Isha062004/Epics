@@ -1,9 +1,13 @@
 import React from 'react';
-import './index.css';
 import AuthContainer from './components/AuthContainer';
+import './index.css';
 
 function App() {
-  return <AuthContainer />;
+  return (
+    <div>
+      <AuthContainer />
+    </div>
+  );
 }
 
 export default App;
